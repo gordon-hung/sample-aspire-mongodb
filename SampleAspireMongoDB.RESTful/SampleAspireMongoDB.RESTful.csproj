@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.MongoDB.Driver" Version="17.0.2" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="11.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SampleAspireMongoDB.Core\SampleAspireMongoDB.Core.csproj" />
+    <ProjectReference Include="..\SampleAspireMongoDB.Repositories\SampleAspireMongoDB.Repositories.csproj" />
+    <ProjectReference Include="..\SampleAspireMongoDB.ServiceDefaults\SampleAspireMongoDB.ServiceDefaults.csproj" />
+  </ItemGroup>
+
+</Project>

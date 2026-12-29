@@ -1,6 +1,6 @@
-# ghlearning-aspire-mongodb-sample
+# sample-aspire-mongodb
 
-[![.NET](https://github.com/gordon-hung/ghlearning-aspire-mongodb-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-aspire-mongodb-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-aspire-mongodb-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-aspire-mongodb-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-aspire-mongodb-sample)
+[![.NET](https://github.com/gordon-hung/sample-aspire-mongodb/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-aspire-mongodb/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-aspire-mongodb) [![codecov](https://codecov.io/gh/gordon-hung/sample-aspire-mongodb/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-aspire-mongodb)
 
 [English](README.md) | **繁體中文**
 
@@ -20,11 +20,11 @@
 
 | 專案 | 職責 |
 |---|---|
-| `Aspire.MongoDBSample.AppHost` | Aspire app host。加入 `mongo` 伺服器、`mongodb` 資料庫，並以 `AddDotnetProject` 加入 RESTful 專案。 |
-| `Aspire.MongoDBSample.ServiceDefaults` | 共用的 Aspire 預設：OpenTelemetry、健康檢查、服務探索與韌性。 |
-| `Aspire.MongoDBSample.RESTful` | Web API。`UsersController` 送出 MediatR 請求；啟動時會建立種子使用者 `Gordon_Hung`。 |
-| `Aspire.MongoDBSample.Core` | 應用層：MediatR handler 以及 `IUserRepository`、`IPasswordHasher`、`IUserIdGenerator` 抽象。 |
-| `Aspire.MongoDBSample.Repositories` | MongoDB 實作：`UserRepository`（資料庫 `sample`、集合 `user`、`username` 唯一索引）、BCrypt `PasswordHasher` 與 36 進位 `UserIdGenerator`。 |
+| `SampleAspireMongoDB.AppHost` | Aspire app host。加入 `mongo` 伺服器、`mongodb` 資料庫，並以 `AddDotnetProject` 加入 RESTful 專案。 |
+| `SampleAspireMongoDB.ServiceDefaults` | 共用的 Aspire 預設：OpenTelemetry、健康檢查、服務探索與韌性。 |
+| `SampleAspireMongoDB.RESTful` | Web API。`UsersController` 送出 MediatR 請求；啟動時會建立種子使用者 `Gordon_Hung`。 |
+| `SampleAspireMongoDB.Core` | 應用層：MediatR handler 以及 `IUserRepository`、`IPasswordHasher`、`IUserIdGenerator` 抽象。 |
+| `SampleAspireMongoDB.Repositories` | MongoDB 實作：`UserRepository`（資料庫 `sample`、集合 `user`、`username` 唯一索引）、BCrypt `PasswordHasher` 與 36 進位 `UserIdGenerator`。 |
 | `*.UnitTest` | Core、Repositories（以 NSubstitute 模擬 MongoDB 介面）與 RESTful controller 的單元測試，不需要 MongoDB 伺服器。 |
 
 ## API
@@ -45,10 +45,10 @@
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project Aspire.MongoDBSample.AppHost
+dotnet run --project SampleAspireMongoDB.AppHost
 ```
 
-app host 會開啟 Aspire 儀表板，並啟動 MongoDB 與 Web API。可用 `Aspire.MongoDBSample.RESTful/Aspire.MongoDBSample.RESTful.http` 或 `/swagger` 試用 API。
+app host 會開啟 Aspire 儀表板，並啟動 MongoDB 與 Web API。可用 `SampleAspireMongoDB.RESTful/SampleAspireMongoDB.RESTful.http` 或 `/swagger` 試用 API。
 
 ## 給 AI 代理
 

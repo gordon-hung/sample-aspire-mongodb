@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-aspire-mongodb-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-aspire-mongodb**.
 
 ## Read the README first
 
@@ -15,18 +15,18 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-aspire-mongodb-sample`
-- Solution: `Aspire.MongoDBSample.sln`
+- GitHub: `gordon-hung/sample-aspire-mongodb`
+- Solution: `SampleAspireMongoDB.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Projects:
-  - `Aspire.MongoDBSample.AppHost/Aspire.MongoDBSample.AppHost.csproj` (Aspire app host)
-  - `Aspire.MongoDBSample.Core.UnitTest/Aspire.MongoDBSample.Core.UnitTest.csproj` (tests)
-  - `Aspire.MongoDBSample.Core/Aspire.MongoDBSample.Core.csproj` (library)
-  - `Aspire.MongoDBSample.RESTful.UnitTest/Aspire.MongoDBSample.RESTful.UnitTest.csproj` (tests)
-  - `Aspire.MongoDBSample.RESTful/Aspire.MongoDBSample.RESTful.csproj` (web)
-  - `Aspire.MongoDBSample.Repositories.UnitTest/Aspire.MongoDBSample.Repositories.UnitTest.csproj` (tests)
-  - `Aspire.MongoDBSample.Repositories/Aspire.MongoDBSample.Repositories.csproj` (library)
-  - `Aspire.MongoDBSample.ServiceDefaults/Aspire.MongoDBSample.ServiceDefaults.csproj` (library)
+  - `SampleAspireMongoDB.AppHost/SampleAspireMongoDB.AppHost.csproj` (Aspire app host)
+  - `SampleAspireMongoDB.Core.UnitTest/SampleAspireMongoDB.Core.UnitTest.csproj` (tests)
+  - `SampleAspireMongoDB.Core/SampleAspireMongoDB.Core.csproj` (library)
+  - `SampleAspireMongoDB.RESTful.UnitTest/SampleAspireMongoDB.RESTful.UnitTest.csproj` (tests)
+  - `SampleAspireMongoDB.RESTful/SampleAspireMongoDB.RESTful.csproj` (web)
+  - `SampleAspireMongoDB.Repositories.UnitTest/SampleAspireMongoDB.Repositories.UnitTest.csproj` (tests)
+  - `SampleAspireMongoDB.Repositories/SampleAspireMongoDB.Repositories.csproj` (library)
+  - `SampleAspireMongoDB.ServiceDefaults/SampleAspireMongoDB.ServiceDefaults.csproj` (library)
 
 ## Build and test
 

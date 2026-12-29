@@ -1,6 +1,6 @@
-# ghlearning-aspire-mongodb-sample
+# sample-aspire-mongodb
 
-[![.NET](https://github.com/gordon-hung/ghlearning-aspire-mongodb-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-aspire-mongodb-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-aspire-mongodb-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-aspire-mongodb-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-aspire-mongodb-sample)
+[![.NET](https://github.com/gordon-hung/sample-aspire-mongodb/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-aspire-mongodb/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-aspire-mongodb) [![codecov](https://codecov.io/gh/gordon-hung/sample-aspire-mongodb/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-aspire-mongodb)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -20,11 +20,11 @@ A .NET Aspire sample that stores users in **MongoDB** through the Aspire MongoDB
 
 | Project | Responsibility |
 |---|---|
-| `Aspire.MongoDBSample.AppHost` | Aspire app host. Adds the `mongo` server, the `mongodb` database and the RESTful project with `AddDotnetProject`. |
-| `Aspire.MongoDBSample.ServiceDefaults` | Shared Aspire defaults: OpenTelemetry, health checks, service discovery and resilience. |
-| `Aspire.MongoDBSample.RESTful` | Web API. `UsersController` sends MediatR requests; a seed user `Gordon_Hung` is added at startup. |
-| `Aspire.MongoDBSample.Core` | Application layer: MediatR handlers and the `IUserRepository`, `IPasswordHasher` and `IUserIdGenerator` abstractions. |
-| `Aspire.MongoDBSample.Repositories` | MongoDB implementation: `UserRepository` (database `sample`, collection `user`, unique index on `username`), BCrypt `PasswordHasher` and base-36 `UserIdGenerator`. |
+| `SampleAspireMongoDB.AppHost` | Aspire app host. Adds the `mongo` server, the `mongodb` database and the RESTful project with `AddDotnetProject`. |
+| `SampleAspireMongoDB.ServiceDefaults` | Shared Aspire defaults: OpenTelemetry, health checks, service discovery and resilience. |
+| `SampleAspireMongoDB.RESTful` | Web API. `UsersController` sends MediatR requests; a seed user `Gordon_Hung` is added at startup. |
+| `SampleAspireMongoDB.Core` | Application layer: MediatR handlers and the `IUserRepository`, `IPasswordHasher` and `IUserIdGenerator` abstractions. |
+| `SampleAspireMongoDB.Repositories` | MongoDB implementation: `UserRepository` (database `sample`, collection `user`, unique index on `username`), BCrypt `PasswordHasher` and base-36 `UserIdGenerator`. |
 | `*.UnitTest` | Unit tests for Core, Repositories (MongoDB interfaces faked with NSubstitute) and the RESTful controllers. No MongoDB server is needed. |
 
 ## API
@@ -45,10 +45,10 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and a contai
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project Aspire.MongoDBSample.AppHost
+dotnet run --project SampleAspireMongoDB.AppHost
 ```
 
-The app host opens the Aspire dashboard, starts MongoDB and the Web API. Use `Aspire.MongoDBSample.RESTful/Aspire.MongoDBSample.RESTful.http` or `/swagger` to try the API.
+The app host opens the Aspire dashboard, starts MongoDB and the Web API. Use `SampleAspireMongoDB.RESTful/SampleAspireMongoDB.RESTful.http` or `/swagger` to try the API.
 
 ## For AI agents
 
