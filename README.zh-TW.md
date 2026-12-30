@@ -1,6 +1,6 @@
 # sample-aspire-mongodb
 
-[![.NET](https://github.com/gordon-hung/sample-aspire-mongodb/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-aspire-mongodb/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-aspire-mongodb) [![codecov](https://codecov.io/gh/gordon-hung/sample-aspire-mongodb/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-aspire-mongodb)
+[![.NET](https://github.com/gordon-hung/sample-aspire-mongodb/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-aspire-mongodb/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-aspire-mongodb) [![codecov](https://codecov.io/gh/gordon-hung/sample-aspire-mongodb/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-aspire-mongodb)
 
 [English](README.md) | **繁體中文**
 
