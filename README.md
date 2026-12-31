@@ -1,6 +1,6 @@
 # sample-aspire-mongodb
 
-[![.NET](https://github.com/gordon-hung/sample-aspire-mongodb/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-aspire-mongodb/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-aspire-mongodb) [![codecov](https://codecov.io/gh/gordon-hung/sample-aspire-mongodb/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-aspire-mongodb)
+[![.NET](https://github.com/gordon-hung/sample-aspire-mongodb/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-aspire-mongodb/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-aspire-mongodb) [![codecov](https://codecov.io/gh/gordon-hung/sample-aspire-mongodb/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-aspire-mongodb) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-aspire-mongodb&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-aspire-mongodb)
 
 **English** | [繁體中文](README.zh-TW.md)
 
