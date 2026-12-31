@@ -21,6 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\SampleAspireMongoDB.AppHost\SampleAspireMongoDB.AppHost.csproj" />
     <ProjectReference Include="..\SampleAspireMongoDB.RESTful\SampleAspireMongoDB.RESTful.csproj" />
   </ItemGroup>
 

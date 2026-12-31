@@ -6,4 +6,4 @@ var mongodb = mongo.AddDatabase("mongodb");
 builder.AddDotnetProject("sample-aspire-mongodb-restful", "../SampleAspireMongoDB.RESTful/SampleAspireMongoDB.RESTful.csproj").WithReference(mongodb)
 	.WaitFor(mongodb);
 
-builder.Build().Run();
+await builder.Build().RunAsync().ConfigureAwait(false);
